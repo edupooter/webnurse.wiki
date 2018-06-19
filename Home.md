@@ -2,11 +2,8 @@ Welcome to the webnurse wiki!
 
 This project was made for my final exam on technology graduation.
 
-Here are some few artifacts on the third iteration:
-![Class Diagram](https://www.dropbox.com/s/n0ehcg3few3f600/Diagrama%20de%20Classes%20-%20itera%C3%A7%C3%A3o%203.png?dl=0)
+Here are some few artifacts and snapshots made on third iteration:
 
-![Sequence Diagram](https://www.dropbox.com/s/d0ixjfcwsgvp9gy/Diagrama%20de%20Sequ%C3%AAncia%20-%20itera%C3%A7%C3%A3o%203.png?dl=0)
+<a href="https://ibb.co/hi4yQJ"><img src="https://thumb.ibb.co/hi4yQJ/Ajuda.png" alt="Ajuda" border="0"></a> <a href="https://ibb.co/dWwCkJ"><img src="https://thumb.ibb.co/dWwCkJ/Dashboard_celular_1.png" alt="Dashboard_celular_1" border="0"></a> <a href="https://ibb.co/csAGCy"><img src="https://thumb.ibb.co/csAGCy/Dashboard.png" alt="Dashboard" border="0"></a> <a href="https://ibb.co/eSGpXy"><img src="https://thumb.ibb.co/eSGpXy/Equipamento.png" alt="Equipamento" border="0"></a> <a href="https://ibb.co/cA0isy"><img src="https://thumb.ibb.co/cA0isy/Equipe_e_Kit.png" alt="Equipe_e_Kit" border="0"></a> <a href="https://ibb.co/fWO3sy"><img src="https://thumb.ibb.co/fWO3sy/Fim_estimado.png" alt="Fim_estimado" border="0"></a> <a href="https://ibb.co/jX7UXy"><img src="https://thumb.ibb.co/jX7UXy/Kit_equipamentos.png" alt="Kit_equipamentos" border="0"></a> <a href="https://ibb.co/mUPXkJ"><img src="https://thumb.ibb.co/mUPXkJ/Link.png" alt="Link" border="0"></a> <a href="https://ibb.co/gyOQ5J"><img src="https://thumb.ibb.co/gyOQ5J/Procedimentos_altera_o.png" alt="Procedimentos_altera_o" border="0"></a> <a href="https://ibb.co/dmGdQJ"><img src="https://thumb.ibb.co/dmGdQJ/Procedimentos_inclus_o.png" alt="Procedimentos_inclus_o" border="0"></a> <a href="https://ibb.co/iwfSKd"><img src="https://thumb.ibb.co/iwfSKd/Procedimentos_inclus_o_altera_o.png" alt="Procedimentos_inclus_o_altera_o" border="0"></a> <a href="https://ibb.co/kkK9Xy"><img src="https://thumb.ibb.co/kkK9Xy/Procedimentos_index.png" alt="Procedimentos_index" border="0"></a>
 
-![ER Diagram](https://www.dropbox.com/s/han5uo6pv76yykr/Modelo%20Entidade%20Relacionamento%20-%20itera%C3%A7%C3%A3o%203.png?dl=0)
-
-![Use Case Diagram](https://www.dropbox.com/s/9tm65ji8m77u4kr/Casos%20de%20Uso%20-%20Itera%C3%A7%C3%A3o%203.png?dl=0)
+<a href="https://ibb.co/m5Gv5J"><img src="https://thumb.ibb.co/m5Gv5J/Diagrama_de_Classes_itera_o_3.png" alt="Diagrama_de_Classes_itera_o_3" border="0"></a> <a href="https://ibb.co/cpwHKd"><img src="https://thumb.ibb.co/cpwHKd/Diagrama_de_Sequ_ncia_itera_o_3.png" alt="Diagrama_de_Sequ_ncia_itera_o_3" border="0"></a> <a href="https://ibb.co/fRXred"><img src="https://thumb.ibb.co/fRXred/Esbo_o_da_Solu_o.png" alt="Esbo_o_da_Solu_o" border="0"></a> <a href="https://ibb.co/jRVzXy"><img src="https://thumb.ibb.co/jRVzXy/Modelo_Entidade_Relacionamento_itera_o_3.png" alt="Modelo_Entidade_Relacionamento_itera_o_3" border="0"></a>
