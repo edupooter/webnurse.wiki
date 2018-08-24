@@ -9,4 +9,4 @@ Here are some few artifacts and snapshots made on third iteration:
 <a href="https://ibb.co/m5Gv5J"><img src="https://thumb.ibb.co/m5Gv5J/Diagrama_de_Classes_itera_o_3.png" alt="Diagrama_de_Classes_itera_o_3" border="0"></a> <a href="https://ibb.co/cpwHKd"><img src="https://thumb.ibb.co/cpwHKd/Diagrama_de_Sequ_ncia_itera_o_3.png" alt="Diagrama_de_Sequ_ncia_itera_o_3" border="0"></a> <a href="https://ibb.co/fRXred"><img src="https://thumb.ibb.co/fRXred/Esbo_o_da_Solu_o.png" alt="Esbo_o_da_Solu_o" border="0"></a> <a href="https://ibb.co/jRVzXy"><img src="https://thumb.ibb.co/jRVzXy/Modelo_Entidade_Relacionamento_itera_o_3.png" alt="Modelo_Entidade_Relacionamento_itera_o_3" border="0"></a>
 
 Full documentation here:
-https://www.dropbox.com/s/4zma4bvwxh6ljyf/Relat%C3%B3rio%20Final%20de%20Projeto%20-%20Eduardo%20Pooter%20Reis.pdf?dl=0
+https://www.dropbox.com/s/b3exdfxuvwyllnv/Relat%C3%B3rio%20Final%20de%20Projeto%20-%20Eduardo%20Pooter%20Reis.docx?dl=0
